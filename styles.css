@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.topbar {
+  background: #222;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Flipbook container */
+#flipbook {
+  margin: auto;
+  width: 90vw;
+  height: 90vh;
+}
+
+/* Each page */
+#flipbook .page {
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+#flipbook .page img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
